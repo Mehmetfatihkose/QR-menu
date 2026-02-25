@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+backend/.next/
+frontend/dist/
+frontend/.vite/
+
+# Environment files (sensitive!)
+.env
+.env.local
+.env.production
+backend/.env
+backend/.env.local
+backend/.env.production
+
+# Database (local only - upload manually to server)
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Uploads (upload separately)
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp
+backend/_backend_zip_tmp/
+backend/scripts/update-admin.ts
