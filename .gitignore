@@ -5,6 +5,7 @@ node_modules/
 backend/.next/
 frontend/dist/
 frontend/.vite/
+backend/generated/
 
 # Environment files (sensitive!)
 .env
