@@ -14,9 +14,12 @@ backend/.env
 backend/.env.local
 backend/.env.production
 
-# Database (local only - upload manually to server)
-backend/prisma/dev.db
+# Database (Render.com'da gerekli — dahil ediyoruz)
 backend/prisma/dev.db-journal
+
+# SSH Keys (never commit!)
+hayal_ssh_key
+hayal_ssh_key.pub
 
 # Uploads (upload separately)
 backend/public/uploads/*
